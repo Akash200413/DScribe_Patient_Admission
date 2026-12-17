@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import './App.css'
 
-const API_URL = 'https://dscribe-patient-admission.ethiodeploy.app';
+const API_URL = 'https://dscribe-patient-admission.ethiodeploy.xyz';
 
 const wards = [
   'General Ward',
